@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">AI Job Finder</string>
+    <string name="profile_title">Career Profile</string>
+    <string name="skills_label">Skills &amp; Expertise</string>
+    <string name="skills_placeholder">e.g. Python, SQL, Project Management, Customer Service, Kotlin, Figma, Communication...</string>
+    <string name="education_label">Education &amp; Credentials</string>
+    <string name="education_placeholder">e.g. Bachelor of Science in Computer Science, High School Diploma, Udemy Certificates, Self-Taught Developer...</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="profile_saved">Profile saved successfully!</string>
+    <string name="suggested_jobs_title">AI Job Matching</string>
+    <string name="find_jobs">Generate Recommendations</string>
+    <string name="finding_jobs">Analyzing Profile with Gemini...</string>
+    <string name="empty_jobs_title">No Jobs Suggested Yet</string>
+    <string name="empty_jobs_desc">Fill in your skills and education under the Profile tab, then generate recommendations to find matching jobs, internships, and remote roles.</string>
+    <string name="job_type_all">All Matches</string>
+    <string name="job_type_ft">Full-time</string>
+    <string name="job_type_intern">Internship</string>
+    <string name="job_type_wfh">Remote / WFH</string>
+    <string name="bookmark_tab">Saved</string>
+    <string name="home_tab">Home</string>
+    <string name="profile_tab">Profile</string>
+    <string name="jobs_tab">Match Maker</string>
+    <string name="error_missing_info">Please fill out your Skills and Education on the Profile tab first!</string>
+    <string name="no_saved_jobs">Keep track of interesting positions by saving them. Open a recommendation and tap bookmark to add it here!</string>
+    <string name="history_title">Search History</string>
+    <string name="skills_required_header">Key Skills Required:</string>
+    <string name="matching_score_label">Match Strength</string>
+    <string name="how_to_apply">AI Application Strategy:</string>
+</resources>
